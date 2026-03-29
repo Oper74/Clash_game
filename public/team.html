@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CLASH Team</title>
+    <link rel="stylesheet" href="/styles.css" />
+</head>
+
+<body class="team-page">
+    <div class="ambient-shape ambient-one"></div>
+    <div class="ambient-shape ambient-two"></div>
+
+    <main class="app-shell">
+        <header class="topbar">
+            <div>
+                <h1>CLASH Team Device</h1>
+                <p>Join your team, answer quickly, and time abilities well.</p>
+            </div>
+            <a class="ghost-link" href="/">Back to Home</a>
+        </header>
+
+        <section id="errorBanner" class="error-banner hidden"></section>
+
+        <section id="joinSection" class="panel">
+            <h2>Join Game</h2>
+            <form id="joinForm" class="join-form">
+                <label class="field-block" for="joinCodeInput">
+                    <span class="field-label">Join Code</span>
+                    <input id="joinCodeInput" type="text" maxlength="6" required />
+                </label>
+
+                <label class="field-block" for="teamSelect">
+                    <span class="field-label">Team</span>
+                    <select id="teamSelect" required>
+                        <option value="red">Red</option>
+                        <option value="blue">Blue</option>
+                        <option value="yellow">Yellow</option>
+                        <option value="green">Green</option>
+                    </select>
+                </label>
+
+                <label class="field-block" for="deviceNameInput">
+                    <span class="field-label">Device Name (Optional)</span>
+                    <input id="deviceNameInput" type="text" maxlength="40" />
+                </label>
+
+                <button class="btn btn-primary" type="submit">Join Team</button>
+            </form>
+        </section>
+
+        <section id="gameSection" class="panel-grid team-layout hidden">
+            <article class="panel">
+                <h2>Match Status</h2>
+                <div id="statusCard" class="text-block"></div>
+                <div id="timerStrip" class="timer-strip"></div>
+
+                <div class="subpanel">
+                    <h3>Scoreboard</h3>
+                    <div id="scoreboardWrap"></div>
+                </div>
+            </article>
+
+            <article class="panel">
+                <h2>Question & Actions</h2>
+                <div id="questionPanel" class="question-card"></div>
+                <div id="actionPanel" class="action-panel"></div>
+            </article>
+
+            <article class="panel">
+                <h2>Recent Events</h2>
+                <ul id="eventFeed" class="feed-list"></ul>
+                <p class="tiny-note">
+                    Anti-cheat focus checks run only when your team is actively answering.
+                </p>
+            </article>
+        </section>
+    </main>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/common.js"></script>
+    <script src="/team.js"></script>
+</body>
+
+</html>

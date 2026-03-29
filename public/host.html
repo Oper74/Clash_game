@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CLASH Host</title>
+    <link rel="stylesheet" href="/styles.css" />
+</head>
+
+<body class="host-page">
+    <div class="ambient-shape ambient-one"></div>
+    <div class="ambient-shape ambient-two"></div>
+
+    <main class="app-shell">
+        <header class="topbar">
+            <div>
+                <h1>CLASH Host</h1>
+                <p>Control the session, monitor scores, and keep rounds moving.</p>
+            </div>
+            <a class="ghost-link" href="/">Back to Home</a>
+        </header>
+
+        <section id="errorBanner" class="error-banner hidden"></section>
+
+        <section class="panel-grid host-layout">
+            <article class="panel setup-panel">
+                <h2>Lobby Setup</h2>
+
+                <div class="inline-row">
+                    <div>
+                        <div class="field-label">Join Code</div>
+                        <div id="joinCode" class="join-code">------</div>
+                    </div>
+                    <button id="generateCodeBtn" class="btn btn-outline" type="button">New Code</button>
+                </div>
+
+                <label class="field-block" for="roundsInput">
+                    <span class="field-label">Rounds</span>
+                    <input id="roundsInput" type="number" min="1" max="25" value="3" />
+                </label>
+
+                <label class="field-block" for="questionInput">
+                    <span class="field-label">Questions (JSON Array)</span>
+                    <textarea id="questionInput" rows="14"
+                        placeholder='[{"id":"q-1","text":"...","options":["A","B","C","D"],"correctOption":"A","difficulty":3,"hint":"..."}]'></textarea>
+                </label>
+
+                <div class="button-row">
+                    <button id="loadSampleBtn" class="btn btn-soft" type="button">Load Sample</button>
+                    <button id="saveConfigBtn" class="btn btn-primary" type="button">Save Config</button>
+                    <button id="startGameBtn" class="btn btn-accent" type="button">Start Game</button>
+                </div>
+
+                <button id="resetLobbyBtn" class="btn btn-outline full-width" type="button">Return To Lobby</button>
+
+                <p class="tiny-note">
+                    Question format fields: id, text, options[4], correctOption (A-D or 0-3), difficulty (1-5), hint.
+                </p>
+
+                <div id="configStatus" class="status-line"></div>
+            </article>
+
+            <article class="panel live-panel">
+                <h2>Live Control</h2>
+                <div id="gameMeta" class="meta-strip"></div>
+
+                <div class="subpanel">
+                    <h3>Scoreboard</h3>
+                    <div id="scoreboardWrap"></div>
+                </div>
+
+                <div class="subpanel">
+                    <h3>Current Turn</h3>
+                    <div id="turnSummary" class="text-block"></div>
+                    <div id="questionDetails" class="question-card"></div>
+                </div>
+
+                <div class="subpanel">
+                    <h3>Manual Score Override</h3>
+                    <div class="inline-row">
+                        <select id="adjustTeamSelect"></select>
+                        <input id="adjustDeltaInput" type="number" value="1" step="1" />
+                        <button id="applyAdjustBtn" class="btn btn-outline" type="button">Apply</button>
+                    </div>
+                </div>
+
+                <div class="subpanel">
+                    <h3>Event Feed</h3>
+                    <ul id="eventFeed" class="feed-list"></ul>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/common.js"></script>
+    <script src="/host.js"></script>
+</body>
+
+</html>

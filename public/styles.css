@@ -1,0 +1,499 @@
+@import url("https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Work+Sans:wght@400;600;700&display=swap");
+
+:root {
+    --bg-a: #fff6dd;
+    --bg-b: #d5f0ff;
+    --ink: #16222e;
+    --muted: #556270;
+    --panel: rgba(255, 255, 255, 0.82);
+    --line: rgba(22, 34, 46, 0.13);
+
+    --red: #d62828;
+    --blue: #1d4ed8;
+    --yellow: #f59e0b;
+    --green: #16a34a;
+
+    --btn: #0f172a;
+    --btn-text: #f8fafc;
+    --shadow: 0 14px 36px rgba(22, 34, 46, 0.12);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    font-family: "Work Sans", "Segoe UI", Tahoma, sans-serif;
+    color: var(--ink);
+    background:
+        radial-gradient(circle at 20% 20%, rgba(255, 209, 102, 0.22) 0, transparent 35%),
+        radial-gradient(circle at 80% 0%, rgba(59, 130, 246, 0.18) 0, transparent 38%),
+        linear-gradient(135deg, var(--bg-a), var(--bg-b));
+    position: relative;
+    overflow-x: hidden;
+}
+
+.ambient-shape {
+    position: fixed;
+    border-radius: 50%;
+    filter: blur(3px);
+    z-index: 0;
+    pointer-events: none;
+}
+
+.ambient-one {
+    width: 300px;
+    height: 300px;
+    background: rgba(244, 114, 182, 0.13);
+    top: -80px;
+    right: -80px;
+}
+
+.ambient-two {
+    width: 260px;
+    height: 260px;
+    background: rgba(34, 197, 94, 0.13);
+    bottom: -90px;
+    left: -70px;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Chakra Petch", "Trebuchet MS", sans-serif;
+    margin: 0;
+}
+
+p {
+    margin: 0;
+}
+
+a {
+    color: inherit;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.app-shell {
+    position: relative;
+    z-index: 1;
+    width: min(1220px, 94vw);
+    margin: 22px auto 36px;
+    animation: rise 0.5s ease;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.topbar p {
+    color: var(--muted);
+    margin-top: 4px;
+}
+
+.ghost-link {
+    border: 1px solid var(--line);
+    text-decoration: none;
+    border-radius: 10px;
+    padding: 10px 14px;
+    background: rgba(255, 255, 255, 0.65);
+    transition: transform 0.15s ease;
+}
+
+.ghost-link:hover {
+    transform: translateY(-1px);
+}
+
+.panel-grid {
+    display: grid;
+    gap: 16px;
+}
+
+.host-layout {
+    grid-template-columns: 1fr 1.35fr;
+}
+
+.team-layout {
+    grid-template-columns: 1fr 1.25fr 0.95fr;
+}
+
+.panel {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 18px;
+    box-shadow: var(--shadow);
+    backdrop-filter: blur(8px);
+}
+
+.subpanel {
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 12px;
+    margin-top: 12px;
+    background: rgba(255, 255, 255, 0.72);
+}
+
+.subpanel h3 {
+    margin-bottom: 8px;
+}
+
+.inline-row {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.button-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.full-width {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.field-block {
+    display: block;
+    margin-top: 12px;
+}
+
+.field-label {
+    display: inline-block;
+    font-size: 0.86rem;
+    color: var(--muted);
+    margin-bottom: 4px;
+}
+
+input,
+select,
+textarea,
+button {
+    font: inherit;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.95);
+    color: var(--ink);
+}
+
+textarea {
+    resize: vertical;
+}
+
+.btn {
+    border: none;
+    border-radius: 11px;
+    padding: 10px 14px;
+    cursor: pointer;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+}
+
+.btn:disabled {
+    opacity: 0.55;
+    transform: none;
+    cursor: not-allowed;
+}
+
+.btn-primary {
+    background: var(--btn);
+    color: var(--btn-text);
+}
+
+.btn-soft {
+    background: #e2e8f0;
+    color: #0f172a;
+}
+
+.btn-accent {
+    background: #0ea5a2;
+    color: #f8fafc;
+}
+
+.btn-outline {
+    border: 1px solid #0f172a;
+    background: transparent;
+    color: #0f172a;
+}
+
+.join-code {
+    font-family: "Chakra Petch", sans-serif;
+    font-size: 2rem;
+    letter-spacing: 0.08em;
+}
+
+.status-line {
+    margin-top: 10px;
+    color: var(--muted);
+    min-height: 1.2em;
+}
+
+.meta-strip {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+}
+
+.pill {
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: rgba(255, 255, 255, 0.9);
+    padding: 6px 10px;
+    font-size: 0.85rem;
+}
+
+.text-block {
+    line-height: 1.45;
+    color: #1e293b;
+}
+
+.question-card {
+    margin-top: 8px;
+    border: 1px dashed rgba(22, 34, 46, 0.22);
+    border-radius: 12px;
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.75);
+    min-height: 70px;
+}
+
+.option-list {
+    display: grid;
+    gap: 7px;
+    margin-top: 10px;
+}
+
+.option-item {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 8px;
+    background: rgba(255, 255, 255, 0.95);
+}
+
+.option-item.correct {
+    border-color: #15803d;
+    background: rgba(34, 197, 94, 0.15);
+}
+
+.option-item.selected {
+    border-color: #1d4ed8;
+}
+
+.option-item.selected.correct {
+    border-color: #15803d;
+}
+
+.feed-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 8px;
+    max-height: 290px;
+    overflow: auto;
+}
+
+.feed-list li {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 8px;
+    background: rgba(255, 255, 255, 0.9);
+    font-size: 0.92rem;
+}
+
+.tiny-note {
+    margin-top: 10px;
+    font-size: 0.84rem;
+    color: var(--muted);
+}
+
+.error-banner {
+    margin-bottom: 12px;
+    border-radius: 10px;
+    border: 1px solid #fca5a5;
+    background: rgba(254, 226, 226, 0.95);
+    color: #991b1b;
+    padding: 10px;
+}
+
+.score-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.score-table th,
+.score-table td {
+    padding: 8px 6px;
+    border-bottom: 1px solid var(--line);
+    text-align: left;
+}
+
+.team-dot {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 7px;
+}
+
+.timer-strip {
+    margin-top: 8px;
+    font-weight: 700;
+}
+
+.action-panel {
+    margin-top: 10px;
+    display: grid;
+    gap: 8px;
+}
+
+.action-card {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.88);
+    padding: 9px;
+}
+
+.action-card h4 {
+    margin: 0 0 6px;
+    font-family: "Chakra Petch", sans-serif;
+}
+
+.answer-grid {
+    display: grid;
+    gap: 8px;
+}
+
+.answer-btn {
+    text-align: left;
+}
+
+.join-form {
+    display: grid;
+    gap: 8px;
+    max-width: 420px;
+}
+
+.landing-page {
+    display: grid;
+    place-items: center;
+}
+
+.landing-wrap {
+    position: relative;
+    z-index: 1;
+    width: min(900px, 92vw);
+    text-align: center;
+    animation: rise 0.5s ease;
+}
+
+.brand-title {
+    font-size: clamp(3rem, 7vw, 5rem);
+    letter-spacing: 0.12em;
+}
+
+.brand-subtitle {
+    margin-top: 2px;
+    color: var(--muted);
+}
+
+.landing-actions {
+    margin-top: 26px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(220px, 1fr));
+    gap: 14px;
+}
+
+.role-card {
+    display: block;
+    text-decoration: none;
+    border-radius: 18px;
+    border: 1px solid var(--line);
+    background: rgba(255, 255, 255, 0.86);
+    box-shadow: var(--shadow);
+    text-align: left;
+    padding: 18px;
+    transition: transform 0.2s ease;
+}
+
+.role-card:hover {
+    transform: translateY(-3px);
+}
+
+.role-label {
+    display: block;
+    font-family: "Chakra Petch", sans-serif;
+    font-size: 1.3rem;
+}
+
+.role-description {
+    display: block;
+    margin-top: 7px;
+    color: var(--muted);
+}
+
+.role-host {
+    border-left: 6px solid #0ea5a2;
+}
+
+.role-team {
+    border-left: 6px solid #fb923c;
+}
+
+@keyframes rise {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 1050px) {
+
+    .host-layout,
+    .team-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 700px) {
+    .landing-actions {
+        grid-template-columns: 1fr;
+    }
+
+    .app-shell {
+        width: 95vw;
+    }
+}

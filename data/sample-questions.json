@@ -1,0 +1,162 @@
+[
+  {
+    "id": "q-1",
+    "text": "What planet do humans live on?",
+    "options": ["Mars", "Earth", "Venus", "Jupiter"],
+    "correctOption": "B",
+    "difficulty": 1,
+    "hint": "It is called the Blue Planet."
+  },
+  {
+    "id": "q-2",
+    "text": "How many days are in a week?",
+    "options": ["5", "6", "7", "8"],
+    "correctOption": "C",
+    "difficulty": 1,
+    "hint": "Think Monday to Sunday."
+  },
+  {
+    "id": "q-3",
+    "text": "Which gas do plants absorb from the air?",
+    "options": ["Oxygen", "Hydrogen", "Carbon dioxide", "Nitrogen"],
+    "correctOption": "C",
+    "difficulty": 2,
+    "hint": "Its chemical formula is CO2."
+  },
+  {
+    "id": "q-4",
+    "text": "What is 9 x 7?",
+    "options": ["63", "56", "72", "49"],
+    "correctOption": "A",
+    "difficulty": 2,
+    "hint": "It is one less than 64."
+  },
+  {
+    "id": "q-5",
+    "text": "Which ocean is the largest?",
+    "options": ["Atlantic", "Indian", "Arctic", "Pacific"],
+    "correctOption": "D",
+    "difficulty": 2,
+    "hint": "It borders Asia and the Americas."
+  },
+  {
+    "id": "q-6",
+    "text": "Who wrote 'Romeo and Juliet'?",
+    "options": ["Charles Dickens", "William Shakespeare", "Mark Twain", "Jane Austen"],
+    "correctOption": "B",
+    "difficulty": 3,
+    "hint": "He is often called England's national poet."
+  },
+  {
+    "id": "q-7",
+    "text": "What is the capital city of Japan?",
+    "options": ["Seoul", "Beijing", "Tokyo", "Bangkok"],
+    "correctOption": "C",
+    "difficulty": 3,
+    "hint": "It hosted the 2020 Olympics."
+  },
+  {
+    "id": "q-8",
+    "text": "Which fraction is equal to 0.75?",
+    "options": ["1/2", "3/4", "2/5", "1/4"],
+    "correctOption": "B",
+    "difficulty": 3,
+    "hint": "Three parts out of four."
+  },
+  {
+    "id": "q-9",
+    "text": "Which blood vessels carry blood away from the heart?",
+    "options": ["Veins", "Arteries", "Capillaries", "Nerves"],
+    "correctOption": "B",
+    "difficulty": 3,
+    "hint": "They are usually shown in red diagrams."
+  },
+  {
+    "id": "q-10",
+    "text": "In computing, what does CPU stand for?",
+    "options": ["Central Processing Unit", "Computer Power Utility", "Central Program Upload", "Control Program Unit"],
+    "correctOption": "A",
+    "difficulty": 3,
+    "hint": "It is the main processor of a computer."
+  },
+  {
+    "id": "q-11",
+    "text": "What is the smallest prime number?",
+    "options": ["0", "1", "2", "3"],
+    "correctOption": "C",
+    "difficulty": 3,
+    "hint": "It is the only even prime number."
+  },
+  {
+    "id": "q-12",
+    "text": "Which layer of Earth lies directly beneath the crust?",
+    "options": ["Inner core", "Outer core", "Mantle", "Lithosphere"],
+    "correctOption": "C",
+    "difficulty": 4,
+    "hint": "It is a very thick, hot rock layer."
+  },
+  {
+    "id": "q-13",
+    "text": "What is the value of pi rounded to 3 decimal places?",
+    "options": ["3.124", "3.142", "3.141", "3.414"],
+    "correctOption": "C",
+    "difficulty": 4,
+    "hint": "It starts with 3.14159..."
+  },
+  {
+    "id": "q-14",
+    "text": "Which scientist proposed the laws of motion and universal gravitation?",
+    "options": ["Albert Einstein", "Isaac Newton", "Galileo Galilei", "Nikola Tesla"],
+    "correctOption": "B",
+    "difficulty": 4,
+    "hint": "An apple story is linked to him."
+  },
+  {
+    "id": "q-15",
+    "text": "What is the chemical symbol for potassium?",
+    "options": ["Po", "Pt", "K", "P"],
+    "correctOption": "C",
+    "difficulty": 4,
+    "hint": "Its symbol comes from the Latin word 'kalium'."
+  },
+  {
+    "id": "q-16",
+    "text": "In which year did the first human land on the moon?",
+    "options": ["1965", "1969", "1972", "1959"],
+    "correctOption": "B",
+    "difficulty": 4,
+    "hint": "It happened in the late 1960s during Apollo 11."
+  },
+  {
+    "id": "q-17",
+    "text": "Which language family does English belong to?",
+    "options": ["Romance", "Germanic", "Slavic", "Uralic"],
+    "correctOption": "B",
+    "difficulty": 5,
+    "hint": "It is the same broad family as German and Dutch."
+  },
+  {
+    "id": "q-18",
+    "text": "What is the derivative of x^2 with respect to x?",
+    "options": ["x", "2x", "x^2", "2"],
+    "correctOption": "B",
+    "difficulty": 5,
+    "hint": "Use the power rule."
+  },
+  {
+    "id": "q-19",
+    "text": "Which country has the largest population as of 2026 estimates?",
+    "options": ["China", "India", "United States", "Indonesia"],
+    "correctOption": "B",
+    "difficulty": 5,
+    "hint": "It surpassed China in recent years."
+  },
+  {
+    "id": "q-20",
+    "text": "What does HTTP stand for?",
+    "options": ["HyperText Transfer Protocol", "High Transmission Text Process", "Hyperlink Text Terminal Program", "Host Transfer Tool Protocol"],
+    "correctOption": "A",
+    "difficulty": 5,
+    "hint": "It is the core protocol used by web browsers."
+  }
+]
